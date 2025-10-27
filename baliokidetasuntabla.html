@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baliokidetasun Tabla</title>
+</head>
+<body>
+    <h1>Baliokidetasun Tabla </h1>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Sartzeko Kondizioa</th>
+                <th>Baliokidetasun Klase Mota</th>
+                <th>Baliozko Klaseak</th>
+                <th>Kodea</th>
+                <th>Kondizioa</th>
+                <th>Emaitza</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Baliozko Klaseak -->
+            <tr>
+                <td rowspan="4">Zenbaki osoa</td>
+                <td>Balore espezifikoa (bikoitia)</td>
+                <td>Zenbaki bikoiti oso bat</td>
+                <td>V1</td>
+                <td>4, 8, 20</td>
+                <td>"Bikoitia"</td>
+            </tr>
+            <tr>
+                <td>Balore espezifikoa (bakoitia)</td>
+                <td>Zenbaki bakoiti oso bat</td>
+                <td>V2</td>
+                <td>7, 13, 25</td>
+                <td>"Bakoitia"</td>
+            </tr>
+            <tr>
+                <td>Muga-balorea</td>
+                <td>Zero balorea</td>
+                <td>V3</td>
+                <td>0</td>
+                <td>"Bikoitia"</td>
+            </tr>
+            <tr>
+                <td>Balore-tartea</td>
+                <td>Zenbaki handi bikoitia</td>
+                <td>V4</td>
+                <td>1000</td>
+                <td>"Bikoitia"</td>
+            </tr>
+            
+            <!-- Baliogabe Klaseak -->
+            <tr>
+                <td rowspan="3">Zenbaki negatiboa</td>
+                <td>Balore espezifikoa (negatiboa)</td>
+                <td>Zenbaki negatibo bakoitia</td>
+                <td>I1</td>
+                <td>-5, -13</td>
+                <td>"ERROR: Zenbaki oso bat sartu behar duzu!"</td>
+            </tr>
+            <tr>
+                <td>Balore espezifikoa (negatiboa)</td>
+                <td>Zenbaki negatibo bikoitia</td>
+                <td>I2</td>
+                <td>-4, -8</td>
+                <td>"ERROR: Zenbaki oso bat sartu behar duzu!"</td>
+            </tr>
+            <tr>
+                <td>Muga-balorea</td>
+                <td>Zero baino gutxiago</td>
+                <td>I3</td>
+                <td>-1</td>
+                <td>"ERROR: Zenbaki oso bat sartu behar duzu!"</td>
+            </tr>
+            
+            <!-- Beste Baliogabe Klaseak -->
+            <tr>
+                <td>Ez-zenbakia</td>
+                <td>Datu mota okerra</td>
+                <td>Katea edo karaktereak</td>
+                <td>I4</td>
+                <td>"abc", "123abc"</td>
+                <td>Inputerrorea</td>
+            </tr>
+            <tr>
+                <td>Zenbaki hamartarra</td>
+                <td>Datu mota okerra</td>
+                <td>Koma flotantea</td>
+                <td>I5</td>
+                <td>3.14</td>
+                <td>Inputerrorea</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
+```
